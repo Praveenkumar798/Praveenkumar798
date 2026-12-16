@@ -40,12 +40,16 @@ Building useful products with robust APIs, event-driven systems and AI automatio
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
+![LangChain](https://img.shields.io/badge/LangChain-RAG-16803c?style=flat-square)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-Vector%20Search-orange?style=flat-square)
+
 </div>
 
 ## 🚀 Featured Projects
 
 | Project | Description | Stack |
 |---|---|---|
+| [**RAGForge**](https://github.com/Praveenkumar798/RAGForge) | Authenticated document intelligence with persistent RAG, private workspaces, citation checks and 13 passing automated tests. | Python · FastAPI · ChromaDB · LangChain · React · Docker |
 | [**ParikshaHub**](https://github.com/Praveenkumar798/ParikshaHub) | Event-driven recruitment exam system with payments, seat allocation, admit cards and evaluation. | TypeScript · React · Express · PostgreSQL · Redis · Docker · MinIO |
 | [**ZUVA IT AI Automation**](https://github.com/Praveenkumar798/zuva-technologies) | AI job application platform with resume optimization, cover letters and tracking. | Next.js · Node.js · MongoDB · LLM APIs |
 | [**TaskForge**](https://github.com/Praveenkumar798/taskforge-web) | Responsive task manager with CRUD, filters, persistence and input sanitization. | React · Vite · Tailwind CSS |
