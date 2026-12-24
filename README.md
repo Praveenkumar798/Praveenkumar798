@@ -9,6 +9,7 @@ Building useful products with robust APIs, event-driven systems and AI automatio
 
 [![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github)](https://github.com/Praveenkumar798?tab=repositories)
 [![Email](https://img.shields.io/badge/Email-Let's%20Connect-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:praveenkumapk63@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/praveenkumar1328k)
 ![Profile views](https://komarev.com/ghpvc/?username=Praveenkumar798&style=for-the-badge&color=2563eb)
 
 </div>
