@@ -21,6 +21,27 @@ Building useful products with robust APIs, event-driven systems and AI automatio
 - 🧠 Interested in **distributed systems, system design, reliable APIs and AI agents**
 - 🚀 Open to **entry-level Software Engineer, Python Developer, Backend Developer and AI Engineer** opportunities
 
+## ⭐ Selected Work
+
+- **[Humanlife](https://github.com/Praveenkumar798/Humanlife)** — AI memory assistant with RAG, pgvector, Gemini Live voice and multimodal OCR.
+- **[ParikshaHub](https://github.com/Praveenkumar798/ParikshaHub)** — Event-driven examination and recruitment platform with microservices, Redis Streams, PostgreSQL and Docker.
+- **[RAGForge](https://github.com/Praveenkumar798/RAGForge)** — Authenticated RAG document Q&A with FastAPI, React, ChromaDB, LangChain and citation validation.
+- **[covid19_analysis](https://github.com/Praveenkumar798/covid19_analysis)** — COVID-19 data analysis and dashboard built with Python, Pandas and Streamlit.
+
+## 📌 Proof at a Glance
+
+- **31 repositories** on GitHub, including AI, backend, full-stack and data projects
+- **276 contributions in the last year**
+- **6 pinned repositories** showcasing selected AI, platform, data and real-time work
+- 🎓 **2025 B.Tech CSE (AI)** graduate, open to entry-level AI and Python roles
+
+## 🧰 Technical Toolkit
+
+- **AI and GenAI:** Python, LangChain, RAG, Gemini, ChromaDB, pgvector, n8n
+- **Backend and APIs:** FastAPI, Node.js, Express, PostgreSQL, Redis, Docker
+- **Frontend and data:** React, TypeScript, JavaScript, Streamlit, Pandas, Matplotlib
+- **Tools:** Git, GitHub, Docker Compose
+
 ## 🛠️ Technologies
 
 <div align="center">
@@ -80,7 +101,8 @@ Building useful products with robust APIs, event-driven systems and AI automatio
 
 I'm interested in collaborating on **backend systems, full-stack products and practical AI applications**.
 
-📫 **Email:** [praveenkumapk63@gmail.com](mailto:praveenkumapk63@gmail.com)
+- 💼 **LinkedIn:** [linkedin.com/in/praveenkumar1328k](https://www.linkedin.com/in/praveenkumar1328k)
+- 📫 **Email:** [praveenkumapk63@gmail.com](mailto:praveenkumapk63@gmail.com)
 
 <div align="center">
 
