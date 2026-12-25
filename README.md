@@ -1,91 +1,27 @@
-<div align="center">
+# Praveen Kumar
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:06b6d4&height=210&section=header&text=Praveen%20Kumar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend%20%7C%20AI%20Automation&descAlignY=61&descSize=18" width="100%" alt="Developer banner" />
+**AI Engineer — Python, GenAI, RAG, LangChain and n8n**
 
-### Hey there, I'm Praveen 👋
-**Software Engineering · Backend Development · AI/LLM Applications**
+I build AI applications and backend systems with Python, retrieval-augmented generation (RAG), LangChain and n8n automation. My work includes document question-answering, AI memory and voice interfaces, event-driven platforms and data dashboards.
 
-Building useful products with robust APIs, event-driven systems and AI automation.
+2025 B.Tech in Computer Science and Engineering (AI), based in Hyderabad, India. Open to entry-level AI and Python roles.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github)](https://github.com/Praveenkumar798?tab=repositories)
-[![Email](https://img.shields.io/badge/Email-Let's%20Connect-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:praveenkumapk63@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/praveenkumar1328k)
-![Profile views](https://komarev.com/ghpvc/?username=Praveenkumar798&style=for-the-badge&color=2563eb)
+## Selected work
 
-</div>
+- **[Humanlife](https://github.com/Praveenkumar798/Humanlife)** — AI memory assistant with RAG, pgvector, Gemini Live voice and multimodal OCR.
+- **[ParikshaHub](https://github.com/Praveenkumar798/ParikshaHub)** — Event-driven examination and recruitment platform with microservices, Redis Streams, PostgreSQL and Docker.
+- **[RAGForge](https://github.com/Praveenkumar798/RAGForge)** — Authenticated RAG document Q&A with FastAPI, React, ChromaDB, LangChain and citation validation.
+- **[covid19_analysis](https://github.com/Praveenkumar798/covid19_analysis)** — COVID-19 data analysis and dashboard built with Python, Pandas and Streamlit.
 
-## 👨‍💻 About Me
+## Technical toolkit
 
-- 🎓 B.Tech Computer Science & Engineering, **Parul University — 2025**
-- 💻 Focused on **backend engineering, full-stack development, GenAI, RAG and automation**
-- 🧠 Interested in **distributed systems, system design, reliable APIs and AI agents**
-- 🚀 Open to **entry-level Software Engineer, Python Developer, Backend Developer and AI Engineer** opportunities
+- **AI and GenAI:** Python, LangChain, RAG, Gemini, ChromaDB, pgvector, n8n
+- **Backend and APIs:** FastAPI, Node.js, Express, PostgreSQL, Redis, Docker
+- **Frontend and data:** React, TypeScript, JavaScript, Streamlit, Pandas, Matplotlib
+- **Tools:** Git, GitHub, Docker Compose
 
-## 🛠️ Technologies
+## Contact
 
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-
-![LangChain](https://img.shields.io/badge/LangChain-RAG-16803c?style=flat-square)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-Vector%20Search-orange?style=flat-square)
-
-</div>
-
-## 🚀 Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [**RAGForge**](https://github.com/Praveenkumar798/RAGForge) | Authenticated document intelligence with persistent RAG, private workspaces, citation checks and 13 passing automated tests. | Python · FastAPI · ChromaDB · LangChain · React · Docker |
-| [**ParikshaHub**](https://github.com/Praveenkumar798/ParikshaHub) | Event-driven recruitment exam system with payments, seat allocation, admit cards and evaluation. | TypeScript · React · Express · PostgreSQL · Redis · Docker · MinIO |
-| [**ZUVA IT AI Automation**](https://github.com/Praveenkumar798/zuva-technologies) | AI job application platform with resume optimization, cover letters and tracking. | Next.js · Node.js · MongoDB · LLM APIs |
-| [**TaskForge**](https://github.com/Praveenkumar798/taskforge-web) | Responsive task manager with CRUD, filters, persistence and input sanitization. | React · Vite · Tailwind CSS |
-| [**TaskForge API**](https://github.com/Praveenkumar798/taskforge-api) | Companion backend application for task management. | REST APIs |
-| [**Personal Expense Tracker**](https://github.com/Praveenkumar798/PERSONAL_EXPENSE_TRACKER) | Personal finance tracking application. | Application development |
-
-## ⚙️ Engineering Interests
-
-**Reliable backend workflows:** idempotency, asynchronous events, background jobs, recovery and observability.
-
-**AI applications:** RAG systems, assistants, APIs and business workflow automation.
-
-**Full-stack products:** accessible interfaces, secure API integrations and maintainable application architecture.
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Praveenkumar798&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Praveenkumar798&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=Praveenkumar798&theme=tokyonight&hide_border=true" alt="Contribution streak" />
-
-</div>
-
-## 🤝 Let's Connect
-
-I'm interested in collaborating on **backend systems, full-stack products and practical AI applications**.
-
-📫 **Email:** [praveenkumapk63@gmail.com](mailto:praveenkumapk63@gmail.com)
-
-<div align="center">
-
-*Build thoughtfully. Test carefully. Keep improving.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:2563eb,100:0f172a&height=110&section=footer" width="100%" alt="Footer" />
-
-</div>
+- **LinkedIn:** [linkedin.com/in/praveenkumar1328k](https://www.linkedin.com/in/praveenkumar1328k)
+- **Email:** [praveenkumapk63@gmail.com](mailto:praveenkumapk63@gmail.com)
+- **GitHub:** [github.com/Praveenkumar798](https://github.com/Praveenkumar798)
