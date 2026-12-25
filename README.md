@@ -76,7 +76,7 @@ Building useful products with robust APIs, event-driven systems and AI automatio
 | [**ZUVA IT AI Automation**](https://github.com/Praveenkumar798/zuva-technologies) | AI job application platform with resume optimization, cover letters and tracking. | Next.js · Node.js · MongoDB · LLM APIs |
 | [**TaskForge**](https://github.com/Praveenkumar798/taskforge-web) | Responsive task manager with CRUD, filters, persistence and input sanitization. | React · Vite · Tailwind CSS |
 | [**TaskForge API**](https://github.com/Praveenkumar798/taskforge-api) | Node.js and Express REST API with PostgreSQL, JWT authentication, RBAC and rate limiting. | Node.js · Express · PostgreSQL |
-| [**Personal Expense Tracker**](https://github.com/Praveenkumar798/PERSONAL_EXPENSE_TRACKER) | AI memory assistant with RAG, pgvector and Redis event processing. | Python · FastAPI · pgvector · Redis |
+| [**Humanlife**](https://github.com/Praveenkumar798/Humanlife) | AI memory assistant with RAG, pgvector and Redis event processing. | Python · FastAPI · pgvector · Redis |
 
 ## ⚙️ Engineering Interests
 
