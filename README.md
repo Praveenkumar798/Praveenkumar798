@@ -26,13 +26,13 @@ Building useful products with robust APIs, event-driven systems and AI automatio
 - **[Humanlife](https://github.com/Praveenkumar798/Humanlife)** — AI memory assistant with RAG, pgvector, Gemini Live voice and multimodal OCR.
 - **[ParikshaHub](https://github.com/Praveenkumar798/ParikshaHub)** — Event-driven examination and recruitment platform with microservices, Redis Streams, PostgreSQL and Docker.
 - **[RAGForge](https://github.com/Praveenkumar798/RAGForge)** — Authenticated RAG document Q&A with FastAPI, React, ChromaDB, LangChain and citation validation.
-- **[covid19_analysis](https://github.com/Praveenkumar798/covid19_analysis)** — COVID-19 data analysis and dashboard built with Python, Pandas and Streamlit.
+- **[ZUVA Technologies](https://github.com/Praveenkumar798/zuva-technologies)** — Next.js, Express and MongoDB platform for AI-assisted job applications, tailored resumes and cover letters.
 
 ## 📌 Proof at a Glance
 
 - **31 repositories** on GitHub, including AI, backend, full-stack and data projects
-- **276 contributions in the last year**
-- **6 pinned repositories** showcasing selected AI, platform, data and real-time work
+- **Regular contributions across AI, backend and full-stack projects**
+- **6 pinned repositories** showcasing selected AI, platform, backend and real-time work
 - 🎓 **2025 B.Tech CSE (AI)** graduate, open to entry-level AI and Python roles
 
 ## 🧰 Technical Toolkit
@@ -75,8 +75,8 @@ Building useful products with robust APIs, event-driven systems and AI automatio
 | [**ParikshaHub**](https://github.com/Praveenkumar798/ParikshaHub) | Event-driven recruitment exam system with payments, seat allocation, admit cards and evaluation. | TypeScript · React · Express · PostgreSQL · Redis · Docker · MinIO |
 | [**ZUVA IT AI Automation**](https://github.com/Praveenkumar798/zuva-technologies) | AI job application platform with resume optimization, cover letters and tracking. | Next.js · Node.js · MongoDB · LLM APIs |
 | [**TaskForge**](https://github.com/Praveenkumar798/taskforge-web) | Responsive task manager with CRUD, filters, persistence and input sanitization. | React · Vite · Tailwind CSS |
-| [**TaskForge API**](https://github.com/Praveenkumar798/taskforge-api) | Companion backend application for task management. | REST APIs |
-| [**Personal Expense Tracker**](https://github.com/Praveenkumar798/PERSONAL_EXPENSE_TRACKER) | Personal finance tracking application. | Application development |
+| [**TaskForge API**](https://github.com/Praveenkumar798/taskforge-api) | Node.js and Express REST API with PostgreSQL, JWT authentication, RBAC and rate limiting. | Node.js · Express · PostgreSQL |
+| [**Personal Expense Tracker**](https://github.com/Praveenkumar798/PERSONAL_EXPENSE_TRACKER) | Personal finance tracking application. | React · Node.js · Express · MongoDB |
 
 ## ⚙️ Engineering Interests
 
