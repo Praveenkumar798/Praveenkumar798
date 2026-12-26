@@ -1,0 +1,64 @@
+name: Live portfolio QA
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright @axe-core/playwright
+      - run: npx playwright install --with-deps chromium firefox webkit
+      - name: Capture screenshots and run checks
+        run: |
+          mkdir -p qa
+          node <<'JS'
+          const {chromium,firefox,webkit}=require('playwright');
+          const {AxeBuilder}=require('@axe-core/playwright');
+          const fs=require('fs');
+          const sites={portfolio:'https://praveenkumar798.github.io/Praveenkumar798/',ragforge:'https://praveenkumar798.github.io/RAGForge/',parikshahub:'https://parikshahub-8pc7.onrender.com/'};
+          (async()=>{
+            const results=[];
+            for(const [engine,type] of Object.entries({chromium,firefox,webkit})){
+              const browser=await type.launch();
+              for(const [site,url] of Object.entries(sites)){
+                for(const [device,viewport] of Object.entries({desktop:{width:1440,height:900},mobile:{width:390,height:844}})){
+                  const page=await browser.newPage({viewport});
+                  const row={engine,site,device,errors:[]};
+                  page.on('pageerror',e=>row.errors.push(e.message));
+                  try{
+                    const start=Date.now();
+                    const response=await page.goto(url,{waitUntil:'domcontentloaded',timeout:60000});
+                    row.loadMs=Date.now()-start;
+                    row.http=response.status();
+                    row.https=page.url().startsWith('https:');
+                    row.title=await page.title();
+                    row.overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2);
+                    await page.screenshot({path:'qa/'+site+'-'+engine+'-'+device+'.png',fullPage:true,timeout:20000});
+                    row.accessibility=(await new AxeBuilder({page}).analyze()).violations.map(v=>({id:v.id,impact:v.impact}));
+                    if(site==='portfolio'){
+                      const pdf=await page.request.get(new URL('Praveen_Kumar_Resume.pdf',url).href);
+                      row.resumePdf=pdf.ok()&&(await pdf.body()).subarray(0,5).toString()==='%PDF-';
+                    }
+                    row.pass=row.http<400&&row.https&&!row.overflow&&!row.errors.length&&!row.accessibility.length&&row.resumePdf!==false;
+                  }catch(e){row.error=e.message;row.pass=false;}
+                  results.push(row);fs.writeFileSync('qa/results.json',JSON.stringify(results,null,2));await page.close();
+                }
+              }
+              await browser.close();
+            }
+            if(results.some(r=>!r.pass))process.exitCode=1;
+          })().catch(e=>{console.error(e);process.exitCode=1;});
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: genuine-screenshots-and-qa
+          path: qa/
