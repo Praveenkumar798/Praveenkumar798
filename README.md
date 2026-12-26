@@ -28,12 +28,15 @@ Building useful products with robust APIs, event-driven systems and AI automatio
 - **[RAGForge](https://github.com/Praveenkumar798/RAGForge)** — Authenticated RAG document Q&A with FastAPI, React, ChromaDB, LangChain and citation validation.
 - **[ZUVA Technologies](https://github.com/Praveenkumar798/zuva-technologies)** — Next.js, Express and MongoDB platform for AI-assisted job applications, tailored resumes and cover letters.
 
-## 📌 Proof at a Glance
+## Engineering evidence
 
-- **31 repositories** on GitHub, including AI, backend, full-stack and data projects
-- **Regular contributions across AI, backend and full-stack projects**
-- **6 pinned repositories** showcasing selected AI, platform, backend and real-time work
-- 🎓 **2025 B.Tech CSE (AI)** graduate, open to entry-level AI and Python roles
+| Project | Reproducible evidence |
+|---|---|
+| RAGForge | [CI runs](https://github.com/Praveenkumar798/RAGForge/actions) · [Browser demo source](https://github.com/Praveenkumar798/RAGForge/blob/main/docs/index.html) · Retrieval evaluation utilities |
+| Humanlife | [Document ingestion workflow](https://github.com/Praveenkumar798/Humanlife/actions/workflows/ingestion.yml) · [Local setup and tests](https://github.com/Praveenkumar798/Humanlife#readme) |
+| ParikshaHub | [Architecture, scenarios and invariant tests](https://github.com/Praveenkumar798/ParikshaHub#readme) |
+
+Hosted demos and full-stack test results should be checked independently. The RAGForge browser demo is a lightweight retrieval demonstration, not a hosted LLM backend.
 
 ## 🧰 Technical Toolkit
 
@@ -86,16 +89,9 @@ Building useful products with robust APIs, event-driven systems and AI automatio
 
 **Full-stack products:** accessible interfaces, secure API integrations and maintainable application architecture.
 
-## 📊 GitHub Activity
+## GitHub Activity
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Praveenkumar798&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Praveenkumar798&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=Praveenkumar798&theme=tokyonight&hide_border=true" alt="Contribution streak" />
-
-</div>
+[Explore repositories](https://github.com/Praveenkumar798?tab=repositories) · [Contribution history](https://github.com/Praveenkumar798)
 
 ## 🤝 Let's Connect
 
