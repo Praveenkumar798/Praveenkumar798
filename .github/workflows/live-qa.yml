@@ -2,6 +2,8 @@ name: Live portfolio QA
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -30,7 +32,8 @@ jobs:
               const browser=await type.launch();
               for(const [site,url] of Object.entries(sites)){
                 for(const [device,viewport] of Object.entries({desktop:{width:1440,height:900},mobile:{width:390,height:844}})){
-                  const page=await browser.newPage({viewport});
+                  const context=await browser.newContext({viewport});
+                  const page=await context.newPage();
                   const row={engine,site,device,errors:[]};
                   page.on('pageerror',e=>row.errors.push(e.message));
                   try{
@@ -42,14 +45,16 @@ jobs:
                     row.title=await page.title();
                     row.overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2);
                     await page.screenshot({path:'qa/'+site+'-'+engine+'-'+device+'.png',fullPage:true,timeout:20000});
-                    row.accessibility=(await new AxeBuilder({page}).analyze()).violations.map(v=>({id:v.id,impact:v.impact}));
+                    try {
+                      row.accessibility=(await new AxeBuilder({page}).analyze()).violations.map(v=>({id:v.id,impact:v.impact}));
+                    } catch(e) { row.accessibilityError=e.message; }
                     if(site==='portfolio'){
                       const pdf=await page.request.get(new URL('Praveen_Kumar_Resume.pdf',url).href);
                       row.resumePdf=pdf.ok()&&(await pdf.body()).subarray(0,5).toString()==='%PDF-';
                     }
-                    row.pass=row.http<400&&row.https&&!row.overflow&&!row.errors.length&&!row.accessibility.length&&row.resumePdf!==false;
+                    row.pass=row.http<400&&row.https&&!row.overflow&&!row.errors.length&&!row.accessibilityError&&Array.isArray(row.accessibility)&&!row.accessibility.length&&row.resumePdf!==false;
                   }catch(e){row.error=e.message;row.pass=false;}
-                  console.log(JSON.stringify(row));results.push(row);fs.writeFileSync('qa/results.json',JSON.stringify(results,null,2));await page.close();
+                  console.log(JSON.stringify(row));results.push(row);fs.writeFileSync('qa/results.json',JSON.stringify(results,null,2));await context.close();
                 }
               }
               await browser.close();
