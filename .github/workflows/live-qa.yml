@@ -49,7 +49,7 @@ jobs:
                     }
                     row.pass=row.http<400&&row.https&&!row.overflow&&!row.errors.length&&!row.accessibility.length&&row.resumePdf!==false;
                   }catch(e){row.error=e.message;row.pass=false;}
-                  results.push(row);fs.writeFileSync('qa/results.json',JSON.stringify(results,null,2));await page.close();
+                  console.log(JSON.stringify(row));results.push(row);fs.writeFileSync('qa/results.json',JSON.stringify(results,null,2));await page.close();
                 }
               }
               await browser.close();
