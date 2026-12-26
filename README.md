@@ -14,6 +14,12 @@ Building useful products with robust APIs, event-driven systems and AI automatio
 
 </div>
 
+
+## Live portfolio and demo
+
+- [Professional portfolio](https://praveenkumar798.github.io/Praveenkumar798/)
+- [RAGForge interactive browser demo](https://praveenkumar798.github.io/RAGForge/) — local lexical retrieval demonstration, not the hosted AI backend.
+
 ## 👨‍💻 About Me
 
 - 🎓 B.Tech Computer Science & Engineering, **Parul University — 2025**
